@@ -1,0 +1,5 @@
+reviews:
+  auto_review:
+    enabled: true
+    base_branches:
+      - '^codex/qa-autofix-dec01-base$'
