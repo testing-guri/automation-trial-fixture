@@ -3,3 +3,4 @@ reviews:
     enabled: true
     base_branches:
       - '^codex/qa-autofix-dec01-base$'
+      - '^codex/review-gate-117312-base$'
